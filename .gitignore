@@ -1,0 +1,49 @@
+# Visual Studio
+.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# .NET Core
+bin/
+obj/
+*.user
+*.cshtml.js
+*.csproj.user
+*.cache
+
+# Entity Framework Core
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+appsettings.local.json
+appsettings.Development.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+coverage/
+.coverage
+.coverage.*
+
+# Misc
+*.old
+*.back
+*.bak
+*.tmp
+*.temp
